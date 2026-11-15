@@ -1,0 +1,83 @@
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  font-family: "Inter", sans-serif;
+}
+
+.card {
+  width: 300px;
+  background-color: hsl(0, 0%, 12%);
+  margin: 80px auto;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: 0.5s;
+}
+
+.card:hover {
+  transform: translatey(-10px);
+}
+
+.text {
+  text-align: center;
+}
+
+img {
+  width: 70px;
+  border-radius: 50%;
+}
+
+h2 {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.5rem;
+  margin-bottom: 7px;
+}
+
+h3 {
+  color: hsl(75, 94%, 57%);
+  font-size: .8rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: .8rem;
+  color: hsl(0, 0%, 80%);
+  margin-bottom: 22px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+button {
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  font-weight: 500;
+  font-family: inherit;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: white;
+}
+.attribution a {
+  color: hsl(75, 94%, 57%);
+}
