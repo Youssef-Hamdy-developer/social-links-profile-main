@@ -31,7 +31,7 @@ body {
 }
 
 img {
-  width: 80px;
+  width: min(100% -2rem, 350px);
   border-radius: 50%;
 }
 
