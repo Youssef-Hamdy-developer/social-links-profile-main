@@ -4,13 +4,17 @@
   box-sizing: border-box;
 }
 
+a {
+  text-decoration: none;
+}
+
 body {
   background-color: hsl(0, 0%, 8%);
   font-family: "Inter", sans-serif;
 }
 
 .card {
-  width: 300px;
+  width: 350px;
   background-color: hsl(0, 0%, 12%);
   margin: 80px auto;
   border-radius: 8px;
@@ -27,7 +31,7 @@ body {
 }
 
 img {
-  width: 70px;
+  width: 80px;
   border-radius: 50%;
 }
 
@@ -56,19 +60,17 @@ p {
   gap: 15px;
 }
 
-button {
+.links a {
   background-color: hsl(0, 0%, 20%);
   color: white;
-  font-weight: 500;
-  font-family: inherit;
+  text-align: center;
+  font-weight: 400;
   padding: 10px;
-  border: none;
   border-radius: 6px;
   transition: 0.5s;
-  cursor: pointer;
 }
 
-button:hover {
+.links a:hover {
   background-color: hsl(75, 94%, 57%);
   color: black;
 }
